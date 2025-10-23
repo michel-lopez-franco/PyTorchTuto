@@ -1,0 +1,66 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+dist/
+pip-wheel-metadata/
+*.egg-info/
+.installed.cfg
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+env.bak/
+venv.bak/
+
+# PyTorch models / checkpoints / weights / runs
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+weights/
+runs/
+models/
+
+# Data and large files (ajusta según tu repo)
+data/
+datasets/
+raw_data/
+processed_data/
+
+# Jupyter
+.ipynb_checkpoints
+
+# IDE / editor
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Logs / temp
+*.log
+*.tmp
+tmp/
+temp/
+
+# Test / cache
+.pytest_cache/
+.mypy_cache/
+coverage/
+htmlcov/
+
+# Environment files / secrets
+.env
+.env.*
+
+# OS files
+.DS_Store
